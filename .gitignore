@@ -1,0 +1,23 @@
+# Mac System Files
+.DS_Store
+
+# Executables
+*.exe
+*.out
+*.o
+asm
+sim
+
+# Visual Studio files (if you move to Windows later)
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# Output text files (we usually don't commit test outputs)
+*.txt
+!memin.txt
+!diskin.txt
+!irq2in.txt
